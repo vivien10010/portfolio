@@ -8,57 +8,58 @@
   * { box-sizing: border-box; }
   html, body { margin: 0; padding: 0; background: #fff; }
   :root {
-    --navy: #17395B; --blue: #1D4E89; --ink: #2A2F36; --muted: #6B7684;
-    --line: #DCE4EE; --bg: #F3F6FA; --soft: #E7EEF7;
+    --navy: #123A63; --blue: #1D4E89; --ink: #12161C; --muted: #68727F;
+    --line: #E3E8EE; --line-2: #C9D3DD; --bg: #F5F8FB; --soft: #E9F0F8;
     --todo-bg: #FFF8DC; --todo-bd: #E0B400; --todo-tx: #7A5B00;
   }
   body {
     font-family: "Microsoft YaHei", "PingFang SC", "Noto Sans CJK SC", sans-serif;
-    color: var(--ink); font-size: 12pt; line-height: 1.5;
+    color: var(--ink); font-size: 10.6pt; line-height: 1.62;
     -webkit-print-color-adjust: exact; print-color-adjust: exact;
   }
   .slide {
-    width: 338.667mm; height: 190.5mm; padding: 11mm 17mm 9mm; background: #fff;
+    width: 338.667mm; height: 190.5mm; padding: 12mm 18mm 9mm; background: #fff;
     display: flex; flex-direction: column; overflow: hidden; position: relative;
     page-break-after: always; break-after: page;
   }
   .slide:last-of-type { page-break-after: auto; break-after: auto; }
 
-  .shead { flex: none; padding-bottom: 3.2mm; margin-bottom: 4.5mm; border-bottom: 0.6mm solid var(--blue); }
-  .kicker { font-size: 10.5pt; font-weight: 700; color: var(--blue); letter-spacing: 0.05em; margin-bottom: 1.6mm; }
-  .shead h1 { margin: 0; font-size: 23pt; line-height: 1.25; color: var(--navy); letter-spacing: 0.02em; }
-  .sbody { flex: 1; min-height: 0; display: flex; flex-direction: column; gap: 4.5mm; }
-  .sfoot { flex: none; margin-top: 3mm; display: flex; justify-content: space-between; font-size: 9pt; color: #8A97A5; }
+  .shead { flex: none; padding-bottom: 3.4mm; margin-bottom: 5.2mm; border-bottom: 0.45mm solid var(--line-2); }
+  .kicker { font-size: 9pt; font-weight: 700; color: var(--blue); letter-spacing: 0.16em; margin-bottom: 2mm; }
+  .shead h1 { margin: 0; font-size: 25pt; font-weight: 700; line-height: 1.28; color: var(--ink); letter-spacing: 0.01em; }
+  .sbody { flex: 1; min-height: 0; display: flex; flex-direction: column; gap: 5mm; }
+  .sfoot { flex: none; margin-top: 3mm; display: flex; justify-content: space-between; font-size: 8.6pt; color: #9AA5B1; letter-spacing: 0.04em; }
 
-  .cols { display: flex; gap: 5mm; flex: 1; min-height: 0; }
-  .col { display: flex; flex-direction: column; gap: 4.5mm; min-width: 0; flex: 1; }
+  .cols { display: flex; gap: 8mm; flex: 1; min-height: 0; }
+  .col { display: flex; flex-direction: column; gap: 5mm; min-width: 0; flex: 1; }
   .cols > .card { flex: 1; }
-  .card { background: var(--bg); border-radius: 2.5mm; padding: 4.2mm 5mm; min-height: 0; }
-  .card.white { background: #fff; border: 0.3mm solid var(--line); }
-  .card h3 { margin: 0 0 2.2mm; font-size: 13.5pt; color: var(--navy); }
-  .card p { margin: 0 0 1.6mm; font-size: 11.5pt; line-height: 1.55; }
+  .card { background: transparent; border-top: 0.35mm solid var(--line-2); padding: 3.2mm 0 0; min-height: 0; }
+  .card.white { background: #fff; border: 0.3mm solid var(--line); border-radius: 1mm; padding: 4mm 4.6mm; }
+  .card h3 { margin: 0 0 2.4mm; font-size: 12pt; font-weight: 700; color: var(--navy); letter-spacing: 0.01em; }
+  .card p { margin: 0 0 1.8mm; font-size: 10.6pt; line-height: 1.68; }
   .card p:last-child { margin-bottom: 0; }
-  ul.dots { margin: 0; padding-left: 4.6mm; font-size: 11.5pt; line-height: 1.6; }
-  ul.dots li { margin-bottom: 1.2mm; }
+  ul.dots { margin: 0; padding-left: 4.4mm; font-size: 10.6pt; line-height: 1.72; }
+  ul.dots li { margin-bottom: 1.5mm; }
   ul.dots li:last-child { margin-bottom: 0; }
-  .note { font-size: 10pt; color: var(--muted); line-height: 1.5; }
-  b.hl { color: var(--navy); }
+  .note { font-size: 9.6pt; color: var(--muted); line-height: 1.62; }
+  b.hl { color: var(--navy); font-weight: 700; }
 
   .todo {
     border: 0.35mm dashed var(--todo-bd); background: var(--todo-bg); color: var(--todo-tx);
     border-radius: 2.5mm; padding: 3mm 4mm; font-size: 10.8pt; line-height: 1.45;
     display: flex; align-items: center; justify-content: center; text-align: center;
   }
-  .tag { display: inline-block; background: var(--soft); color: var(--blue); border-radius: 99mm; padding: 0.8mm 3mm; font-size: 10.4pt; font-weight: 700; margin: 0 1.4mm 1.6mm 0; }
+  .tag { display: inline-block; background: var(--soft); color: var(--navy); border-radius: 99mm; padding: 0.9mm 3.2mm; font-size: 9.8pt; font-weight: 600; margin: 0 1.6mm 1.8mm 0; }
 
-  .kpis { display: flex; gap: 4mm; flex: none; }
-  .kpi { flex: 1; background: var(--bg); border-radius: 2.5mm; padding: 3.6mm 4.2mm; min-width: 0; }
-  .kpi .num { font-size: 25pt; font-weight: 700; color: var(--blue); line-height: 1.15; }
-  .kpi .num small { font-size: 12pt; font-weight: 600; margin-left: 0.6mm; }
-  .kpi .lbl { font-size: 10.4pt; color: var(--muted); margin-top: 1mm; }
+  .kpis { display: flex; gap: 0; flex: none; }
+  .kpi { flex: 1; padding: 0 5mm; min-width: 0; border-left: 0.3mm solid var(--line); }
+  .kpi:first-child { padding-left: 0; border-left: 0; }
+  .kpi .num { font-size: 27pt; font-weight: 700; color: var(--blue); line-height: 1.08; letter-spacing: -0.01em; }
+  .kpi .num small { font-size: 11pt; font-weight: 600; margin-left: 0.6mm; }
+  .kpi .lbl { font-size: 9.4pt; color: var(--muted); margin-top: 1.4mm; line-height: 1.45; }
 
   .flow { display: flex; align-items: stretch; flex: none; }
-  .step { flex: 1; background: var(--bg); border-radius: 2.5mm; padding: 3.2mm 3.6mm; min-width: 0; }
+  .step { flex: 1; background: transparent; border-top: 0.35mm solid var(--line-2); padding: 3mm 0 0; min-width: 0; }
   .step .no { width: 6.2mm; height: 6.2mm; border-radius: 50%; background: var(--blue); color: #fff; font-size: 10pt; font-weight: 700; display: flex; align-items: center; justify-content: center; margin-bottom: 1.6mm; }
   .step b { display: block; font-size: 11.4pt; color: var(--navy); margin-bottom: 0.8mm; }
   .step span { font-size: 9.8pt; color: var(--muted); line-height: 1.42; display: block; }
@@ -70,11 +71,12 @@
   .cap { font-size: 9.9pt; color: var(--muted); line-height: 1.45; margin-top: 1.5mm; }
   .cap b { color: var(--navy); }
 
-  table.cmp { width: 100%; border-collapse: collapse; font-size: 10.4pt; line-height: 1.42; background: #fff; }
-  .cmp th { background: var(--soft); color: var(--navy); text-align: left; padding: 2.2mm 2.6mm; }
-  .cmp td { padding: 2.1mm 2.6mm; border-bottom: 0.25mm solid var(--line); vertical-align: top; }
+  table.cmp { width: 100%; border-collapse: collapse; font-size: 10.2pt; line-height: 1.5; background: transparent; }
+  .cmp th { background: transparent; color: var(--muted); text-align: left; padding: 0 3.4mm 2mm 0; font-size: 9pt; font-weight: 600; letter-spacing: 0.06em; border-bottom: 0.35mm solid var(--line-2); }
+  .cmp td { padding: 2.5mm 3.4mm 2.5mm 0; border-bottom: 0.25mm solid var(--line); vertical-align: top; }
   .cmp tr:last-child td { border-bottom: none; }
-  .cmp td:first-child { font-weight: 700; color: var(--navy); white-space: nowrap; }
+  .cmp td:first-child { font-weight: 700; color: var(--navy); white-space: nowrap; padding-right: 4.5mm; }
+  .cmp .sub { display: block; font-size: 9pt; color: var(--muted); margin-top: 0.9mm; line-height: 1.45; }
 
   .bars { display: flex; align-items: stretch; gap: 2.4mm; height: 31mm; margin-top: 1mm; }
   .bar { flex: 1; display: flex; flex-direction: column; align-items: center; min-width: 0; }
@@ -96,7 +98,7 @@
   .nm { font-size: 18pt; font-weight: 700; color: var(--navy); margin-bottom: 1.6mm; letter-spacing: 0.1em; }
 
   ol.toc { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 3.4mm; flex: 1; min-height: 0; }
-  .toc li { display: flex; align-items: center; gap: 6mm; background: var(--bg); border-radius: 2.5mm; padding: 3mm 6mm; flex: 1; }
+  .toc li { display: flex; align-items: center; gap: 6mm; background: transparent; border-bottom: 0.3mm solid var(--line); padding: 2.6mm 0; flex: 1; }
   .toc .no { font-size: 23pt; font-weight: 700; color: var(--blue); line-height: 1; }
   .toc b { font-size: 14pt; color: var(--navy); display: block; }
   .toc .sum { font-size: 10.4pt; color: var(--muted); display: block; margin-top: 0.4mm; }
@@ -123,6 +125,7 @@
   .end p { font-size: 14pt; color: var(--ink); margin: 0 0 3mm; }
   .end .contact { margin-top: 10mm; font-size: 12pt; color: var(--muted); line-height: 1.9; }
   .end .todo { width: 150mm; margin: 5mm auto 0; }
+  .end .sfoot { align-self: stretch; }
 </style>
 </head>
 <body>
@@ -150,17 +153,17 @@
     <div class="cols" style="flex:none; height:40mm">
       <div class="card" style="flex:none; width:126mm; display:flex; gap:5.5mm; align-items:center">
         <img class="avatar" src="assets/photo.png" alt="">
-        <div><div class="nm">冯琛</div><p style="font-size:10.8pt; margin:0; color:var(--muted)">浙江工商大学 2028 届<br>市场营销–人工智能 双学士</p></div>
+        <div><div class="nm">冯琛</div><p style="font-size:10.8pt; margin:0; color:var(--muted)">浙江工商大学 2028 届<br>市场营销–人工智能 双学士学位复合型人才培养项目</p></div>
       </div>
-      <div class="card" style="flex:1"><h3>一句话介绍</h3><p>3 段出海企业营销实习，覆盖海外社媒从 0 到 1、KOL 合作与 AI 内容生产（GEO / SEO）；在项目里独立开发 2 个质检 Skill，课余开源 1 个社媒内容 Agent，把重复的内容工作做成流程。</p></div>
+      <div class="card" style="flex:1"><h3>一句话介绍</h3><p>3 段出海企业营销实习，覆盖海外社媒内容运营、KOL 合作与 AI 内容生产（GEO / SEO）；在项目里独立开发 2 个质检 Skill，课余开源 1 个社媒内容 Agent，把重复的内容工作做成流程。</p></div>
     </div>
     <div class="cols">
       <div class="col" style="flex:1.3">
         <div class="card" style="flex:1; padding:3.8mm 4.6mm"><h3>经历时间线</h3>
           <ul class="tl">
             <li><b>2026.04 – 07</b>虚现科技 · 海外市场营销实习生<span>KAT VR 红人挑战赛达人运营 · 6 个海外平台运营</span></li>
-            <li><b>2026.07 – 09</b>涂鸦（CONOW）· 品牌内容实习生<span>荷兰账号从 0 到 1 · 竞品研究 · 传播方案 · 内容产出</span></li>
-            <li><b>2026.09 – 至今</b>北辰星穹科技 · 项目专员 / 助理<span>DramaGo GEO 项目 · 内容生产工作流 · 自研 QC 与去 AI 味 Skill</span></li>
+            <li><b>2026.07 – 09</b>涂鸦（CONOW）· 品牌内容实习生<span>荷兰账号内容运营 · 竞品研究 · 传播方案 · 内容产出</span></li>
+            <li><b>2026.09 – 至今</b>北辰星穹科技 · GEO 增长实习生<span>DramaGo GEO 项目 · 内容生产工作流 · 自研 QC 与去 AI 味 Skill</span></li>
             <li><b>课余</b>个人项目与课程项目<span>品牌内容创作 Agent（开源）· 京东手机商品数据分析与动态策略模型</span></li>
           </ul>
         </div>
@@ -189,7 +192,7 @@
   <header class="shead"><div class="kicker">CONTENTS</div><h1>目录：5 个案例，从调研到落地</h1></header>
   <main class="sbody">
     <ol class="toc">
-      <li><span class="no">01</span><div><b>CONOW 荷兰社媒：从 0 到 1</b><span class="sum">涂鸦 · 品牌内容实习生　竞品研究 → 传播方案 → 多语言内容产出 → 复盘</span></div><span class="pg">P.04 – 09</span></li>
+      <li><span class="no">01</span><div><b>CONOW 荷兰社媒：内容运营体系</b><span class="sum">涂鸦 · 品牌内容实习生　竞品研究 → 传播方案 → 多语言内容产出 → 复盘</span></div><span class="pg">P.04 – 09</span></li>
       <li><span class="no">02</span><div><b>KAT VR 红人挑战赛：达人运营</b><span class="sum">虚现科技 · 海外市场营销实习生　两届海外短视频赛事的达人建联、排期与深度合作</span></div><span class="pg">P.10</span></li>
       <li><span class="no">03</span><div><b>GEO 内容生产与自研 Skill</b><span class="sum">北辰星穹 · DramaGo GEO 项目　Agent 工作流 · QC Skill · 去 AI 味 Skill</span></div><span class="pg">P.11 – 12</span></li>
       <li><span class="no">04</span><div><b>品牌内容创作 Agent（开源）</b><span class="sum">个人项目　一条 Brief → 内容规划 → 初稿 → 品牌合规审核</span></div><span class="pg">P.13</span></li>
@@ -201,29 +204,31 @@
 
 <!-- 04 案例1 背景与目标 -->
 <section class="slide">
-  <header class="shead"><div class="kicker">CASE 01 · 涂鸦（储能品牌 CONOW） · 品牌内容实习生 · 2026.07 – 2026.09</div><h1>CONOW 荷兰社媒：从 0 到 1 搭建内容运营体系</h1></header>
+  <header class="shead"><div class="kicker">CASE 01 · 涂鸦（储能品牌 CONOW） · 品牌内容实习生 · 2026.07 – 2026.09</div><h1>CONOW 荷兰社媒：内容运营的调研、方案与执行</h1></header>
   <main class="sbody">
-    <div class="cols">
+    <div class="cols" style="flex:none">
       <div class="col" style="flex:1.15">
-        <div class="card" style="flex:1"><h3>品牌与市场背景</h3>
+        <div class="card"><h3>品牌与市场背景</h3>
           <ul class="dots">
             <li><b class="hl">新品牌、新市场：</b>CONOW 是涂鸦旗下的家用储能品牌，核心产品 Lyra 2500 系列（AC / Pro）主打即插即用与 AI 能源管理，需要在荷兰快速建立可信度。</li>
-            <li><b class="hl">用户在做一道算术题：</b>荷兰净计量政策自 2027 年起调整，余电收益下降，家庭开始认真比较“要不要装储能”。</li>
             <li><b class="hl">对手体量领先：</b>EcoFlow、Anker SOLIX、Zendure 等已建立成熟的社媒叙事，新账号必须找准差异。</li>
           </ul>
         </div>
       </div>
       <div class="col">
-        <div class="card white" style="flex:1"><h3>我的任务</h3>
+        <div class="card"><h3>我的任务</h3>
           <ul class="dots">
-            <li>负责 CONOW 荷兰地区账号从 0 到 1 的内容运营（Facebook / Instagram / YouTube）</li>
+            <li>负责 CONOW 荷兰地区账号的内容运营（Facebook / Instagram / YouTube）</li>
             <li>市场与竞品研究、传播方案、多语言内容产出、KOL 资源挖掘</li>
           </ul>
+          <p class="note" style="margin-top:2.6mm">我负责账号约 80% 的日常内容运营：内容产出、发布节奏规划、竞品与本地热点追踪。</p>
         </div>
-        <div class="card" style="padding:3.2mm 4.2mm"><p class="note" style="margin:0">我负责账号约 80% 的日常内容运营：内容产出、发布节奏规划、竞品与本地热点追踪。</p></div>
       </div>
     </div>
-    <div class="kpis" style="height:27mm">
+    <div class="card" style="flex:1; display:flex; align-items:center; border-top:0.35mm solid var(--line-2); padding-top:4mm">
+      <p style="margin:0; font-size:15.5pt; line-height:1.55; color:var(--navy); font-weight:600">荷兰家庭在算一道算术题：2027 年净计量政策调整后，余电收益下降，要不要装储能？</p>
+    </div>
+    <div class="kpis" style="flex:none">
       <div class="kpi"><div class="num">30<small>+ 篇</small></div><div class="lbl">累计发布内容</div></div>
       <div class="kpi"><div class="num">5<small> 篇</small></div><div class="lbl">Homify 平台 SEO 品牌文章</div></div>
       <div class="kpi"><div class="num">5<small> 家</small></div><div class="lbl">竞品账号深度拆解</div></div>
@@ -239,14 +244,14 @@
   <header class="shead"><div class="kicker">CASE 01 · 调研与洞察</div><h1>先看清市场：品牌梳理 + 5 家竞品账号拆解</h1></header>
   <main class="sbody">
     <div class="cols" style="flex:none; height:84mm">
-      <div class="card white" style="flex:1.55; padding:3.4mm 4mm">
+      <div style="flex:1.55; min-width:0">
         <table class="cmp">
-          <tr><th>品牌</th><th>定位</th><th>视觉风格</th><th>发布节奏</th><th>我提炼的可借鉴点</th></tr>
-          <tr><td>EcoFlow</td><td>高端智能能源生态</td><td>干净、高级；IG / TikTok 很生活化</td><td>高频，IG 约每周 6 条</td><td>把产品放进意想不到的生活场景</td></tr>
-          <tr><td>Anker SOLIX</td><td>可信赖的消费电子品牌</td><td>实景安装、卡点剪辑</td><td>约每周 4 条，视频为主</td><td>“拆箱开头 + 卡点节奏”的模板化生产</td></tr>
-          <tr><td>Zendure</td><td>AI 储能提倡者</td><td>促销感强，偏 B 端</td><td>活动驱动，中高频</td><td>教训：账号风格要统一</td></tr>
-          <tr><td>Marstek</td><td>实用型即插即用产品</td><td>参数、展会、渲染图优先</td><td>偏低频</td><td>参数表达清晰</td></tr>
-          <tr><td>HYXiPOWER</td><td>光伏技术制造商</td><td>工程语言、认证</td><td>偏低频</td><td>把 B 端可信度翻译成消费者语言</td></tr>
+          <tr><th>品牌</th><th>定位与视觉</th><th>发布节奏</th><th>我提炼的可借鉴点</th></tr>
+          <tr><td>EcoFlow</td><td>高端智能能源生态<span class="sub">干净高级；IG / TikTok 生活化</span></td><td>高频，IG 约每周 6 条</td><td>把产品放进意想不到的生活场景</td></tr>
+          <tr><td>Anker SOLIX</td><td>可信赖的消费电子品牌<span class="sub">实景安装、卡点剪辑</span></td><td>约每周 4 条，视频为主</td><td>“拆箱开头 + 卡点节奏”的模板化生产</td></tr>
+          <tr><td>Zendure</td><td>AI 储能提倡者<span class="sub">促销感强，偏 B 端</span></td><td>活动驱动，中高频</td><td>教训：账号风格要统一</td></tr>
+          <tr><td>Marstek</td><td>实用型即插即用产品<span class="sub">参数、展会、渲染图优先</span></td><td>偏低频</td><td>参数表达清晰</td></tr>
+          <tr><td>HYXiPOWER</td><td>光伏技术制造商<span class="sub">工程语言、认证</span></td><td>偏低频</td><td>把 B 端可信度翻译成消费者语言</td></tr>
         </table>
       </div>
       <div class="col" style="flex:1; gap:0">
@@ -258,11 +263,10 @@
         </div>
       </div>
     </div>
-    <div class="card" style="flex:1; display:flex; gap:6mm; align-items:center">
-      <p style="flex:none; margin:0; font-size:13pt; color:var(--blue); font-weight:700">三条洞察</p>
-      <p style="flex:1; margin:0"><b class="hl">生活场景强绑定</b>　产品和生活绑在一起，才有机会破圈。</p>
-      <p style="flex:1; margin:0"><b class="hl">信任比参数重要</b>　测评、达人、真实账单是决策关键。</p>
-      <p style="flex:1; margin:0"><b class="hl">节奏跟着用户的决策走</b>　先认识，再信任，最后下单。</p>
+    <div class="card" style="flex:none; display:flex; gap:10mm">
+      <div style="flex:1; min-width:0"><b class="hl">生活场景强绑定</b><p class="note" style="margin:1.4mm 0 0">产品和生活绑在一起，才有机会破圈。</p></div>
+      <div style="flex:1; min-width:0"><b class="hl">信任比参数重要</b><p class="note" style="margin:1.4mm 0 0">测评、达人、真实账单，比罗列规格更能打动决策。</p></div>
+      <div style="flex:1; min-width:0"><b class="hl">节奏跟着用户的决策走</b><p class="note" style="margin:1.4mm 0 0">先认识，再信任，最后下单。</p></div>
     </div>
   </main>
   <footer class="sfoot"><span>冯琛 · 海外市场营销作品集</span><span>05 / 15</span></footer>
@@ -304,13 +308,13 @@
     <div class="cols" style="flex:1">
       <div class="col" style="flex:1.9; gap:0">
         <div class="cols" style="flex:1; gap:4mm">
-          <div style="flex:1; min-width:0"><div class="shot" style="height:84mm"><img src="assets/p_netmetering.jpg" alt=""></div><div class="cap"><b>政策科普</b> · “Net metering verandert”<br>用本地住房场景解释政策变化，落到“自用更划算”</div></div>
-          <div style="flex:1; min-width:0"><div class="shot" style="height:84mm"><img src="assets/p_backup.jpg" alt=""></div><div class="cap"><b>备电场景</b> · “电网停电了，晚餐照常”<br>用晚餐这一日常瞬间讲备电价值</div></div>
-          <div style="flex:1; min-width:0"><div class="shot" style="height:84mm"><img src="assets/p_energy.jpg" alt=""></div><div class="cap"><b>家庭观赛</b> · “Energy behind every moment”<br>世界杯节点，全家看球不断电</div></div>
+          <div style="flex:1; min-width:0"><div class="shot top" style="height:84mm"><img src="assets/p_netmetering.jpg" alt=""></div><div class="cap"><b>政策科普</b> · “Net metering verandert”<br>用本地住房场景解释政策变化，落到“自用更划算”</div></div>
+          <div style="flex:1; min-width:0"><div class="shot top" style="height:84mm"><img src="assets/p_backup.jpg" alt=""></div><div class="cap"><b>备电场景</b> · “电网停电了，晚餐照常”<br>用晚餐这一日常瞬间讲备电价值</div></div>
+          <div style="flex:1; min-width:0"><div class="shot top" style="height:84mm"><img src="assets/p_energy.jpg" alt=""></div><div class="cap"><b>家庭观赛</b> · “Energy behind every moment”<br>世界杯节点，全家看球不断电</div></div>
         </div>
       </div>
       <div class="col" style="flex:1">
-        <div class="card" style="flex:1"><h3>做法</h3>
+        <div class="card" style="flex:none"><h3>做法</h3>
           <ul class="dots">
             <li>先读品牌规范定基调，再用 AI 工具生成场景图、叠加品牌版式</li>
             <li>文案贴本地语境：政策、动态电价、公寓与租房场景</li>
@@ -318,6 +322,7 @@
           </ul>
         </div>
         <div class="card" style="flex:none"><h3 style="font-size:12pt">产出类型</h3><p class="note">政策科普海报、场景海报、短视频素材、SEO 文章、内容复盘报告</p></div>
+        <div class="card" style="flex:none"><h3 style="font-size:12pt">上线前自检</h3><p class="note">水印、本地语言拼写、徽标一致性——这三项每张海报都要过一遍。</p></div>
       </div>
     </div>
   </main>
@@ -385,7 +390,7 @@
           <li>冷启动阶段没有先定账号目标和数据基线，事后很难判断哪类内容值得加倍投入</li>
         </ul>
       </div>
-      <div class="card white" style="flex:1"><h3>下一步会怎么做</h3>
+      <div class="card" style="flex:1"><h3>下一步会怎么做</h3>
         <ul class="dots">
           <li>补真实用户案例、安装安全与售后内容，回应测评中对软件的反馈</li>
           <li>把表现最好的内容形式沉淀成模板，提高产出稳定性</li>
@@ -423,8 +428,8 @@
         </ul>
       </div>
     </div>
-    <div class="cols" style="flex:none; height:50mm">
-      <div class="shot top" style="flex:1.3; height:50mm"><img src="assets/katvr_reels.png" alt=""></div>
+    <div class="cols" style="flex:none; height:66mm">
+      <div class="shot top" style="flex:1.3; height:66mm"><img src="assets/katvr_reels.png" alt=""></div>
       <div class="card" style="padding:3.2mm 4.2mm">
         <h3 style="font-size:12.5pt; margin-bottom:1.4mm">后台数据与达人管理（KAT Walk C2）</h3>
         <p class="note">左侧：运营期间的 KAT VR Facebook / Instagram Reels 后台内容列表，播放量最高的 5 条为 1.2K–2.7K。</p>
@@ -438,7 +443,7 @@
 
 <!-- 11 案例3 GEO 与自研 Skill -->
 <section class="slide">
-  <header class="shead"><div class="kicker">CASE 03 · 北辰星穹科技 · 项目专员 / 助理（DramaGo GEO 项目） · 2026.09 – 至今</div><h1>GEO 内容生产：用 Agent 工作流和自研 Skill 稳定产出</h1></header>
+  <header class="shead"><div class="kicker">CASE 03 · 北辰星穹科技 · GEO 增长实习生（DramaGo 项目） · 2026.09 – 至今</div><h1>GEO 内容生产：用 Agent 工作流和自研 Skill 稳定产出</h1></header>
   <main class="sbody">
     <div class="flow">
       <div class="step"><div class="no">1</div><b>行业与用户研究</b><span>Agent 产出诊断报告</span></div><div class="arw">›</div>
@@ -463,7 +468,7 @@
         <p>42 条表达规则、固定扣分标准（95 分通过，98 分为目标），保真修改 AI 稿件；“规则得分”与“人工要求是否落实”分开验收。</p>
         <p class="note">配套 Python 守卫脚本，89 项程序测试通过。</p>
       </div>
-      <div class="card white"><h3>GSC 生成式 AI 曝光（全域）</h3>
+      <div class="card"><h3>GSC 生成式 AI 曝光（全域）</h3>
         <div class="bars">
           <div class="bar"><em>3.4K</em><div class="tr"><i style="height:20%"></i></div><span>9.30</span></div>
           <div class="bar"><em>10.7K</em><div class="tr"><i style="height:61%"></i></div><span>10.30</span></div>
@@ -526,7 +531,7 @@
           <li>结果可导出 Markdown 存档，附流程测试</li>
         </ul>
       </div>
-      <div class="card white" style="flex:1"><h3>下一步（Roadmap）</h3>
+      <div class="card" style="flex:1"><h3>下一步（Roadmap）</h3>
         <ul class="dots">
           <li>品牌资料切块向量化，检索后注入提示词</li>
           <li>一次 Brief 生成一周内容日历</li>
@@ -534,9 +539,9 @@
         </ul>
       </div>
     </div>
-    <div class="cols" style="flex:none; height:30mm">
-      <div class="todo" style="flex:1">【待补充：Streamlit 界面截图 ×1–2】</div>
-      <div class="card" style="flex:none; width:92mm; display:flex; align-items:center"><p style="margin:0; font-size:10.8pt">当前状态：MVP（三步工作流 + 界面 + 流程测试），2026.09 开源。</p></div>
+    <div class="cols" style="flex:none; height:52mm">
+      <div class="shot" style="flex:1; height:52mm; border:0.3mm solid var(--line)"><img src="assets/agent_ui.png" style="object-fit:cover; object-position:top" alt="品牌内容创作 Agent 的审校台界面"></div>
+      <div class="card" style="flex:none; width:84mm"><p style="margin:0; font-size:10.4pt">当前状态：MVP——三步工作流、规则审校、网页界面上线，2026.09 开源。</p></div>
     </div>
   </main>
   <footer class="sfoot"><span>冯琛 · 海外市场营销作品集</span><span>13 / 15</span></footer>
